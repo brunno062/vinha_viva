@@ -1,0 +1,105 @@
+/* Vinha Viva - Estilo com tom violeta e marca d'água */
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* Caminho correto para a imagem de fundo principal: fundo.jpg */
+    background: url("/static/img/fundo.jpg") no-repeat center center fixed;
+    background-size: cover; /* Garante que a imagem cubra toda a área */
+    color: #333;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh; /* Garante que o body ocupe 100% da altura da tela */
+}
+
+.container {
+    width: 100%;
+    max-width: 420px;
+    margin: 80px auto;
+    background: rgba(255, 255, 255, 0.95); /* Fundo branco semi-transparente para o contêiner */
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(108, 89, 139, 0.15); /* Sombra suave */
+    padding: 30px;
+}
+
+h1, h2 {
+    text-align: center;
+    color: #6b4c9a; /* tom violeta suave para títulos */
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"] {
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #b9aee2; /* Borda violeta suave */
+    border-radius: 8px;
+    font-size: 16px;
+    background-color: #f6f3fc; /* Fundo claro para inputs */
+}
+
+button {
+    background-color: #8c66c9; /* Tom violeta para botões */
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease; /* Transição suave ao passar o mouse */
+}
+
+button:hover {
+    background-color: #7c58b5; /* Tom violeta mais escuro ao passar o mouse */
+}
+
+a {
+    display: block;
+    text-align: center;
+    margin-top: 10px;
+    color: #6b4c9a; /* Cor violeta para links */
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.form-container {
+    max-width: 400px;
+    margin: 8% auto;
+    padding: 30px;
+    background-color: #fff; /* Fundo branco para o contêiner do formulário */
+    border-radius: 20px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.1); /* Sombra suave */
+}
+
+/* As regras de input e button a seguir podem estar duplicadas ou em conflito
+   com as de cima. Recomendo usar apenas um conjunto para evitar comportamentos inesperados.
+   Mantive-as aqui, mas é bom revisar e consolidar. */
+input, button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 10px;
+}
+
+button {
+    background-color: #a67cc7; /* Outro tom de violeta para botões */
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.reset-link {
+    display: block;
+    margin-top: 10px;
+    text-align: center;
+    color: #6a329f; /* Cor violeta para o link de reset de senha */
+    text-decoration: none;
+}

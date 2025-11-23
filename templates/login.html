@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Login</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="/static/css/style.css"> 
+</head>
+<body class="min-h-screen"> 
+    <div class="flex items-center justify-center min-h-screen bg-black bg-opacity-0">
+        <div class="bg-gray-900 bg-opacity-80 p-8 rounded-2xl shadow-xl w-full max-w-md">
+            
+            <div class="text-center mb-6">
+                <h2 class="text-3xl font-bold text-white">Login</h2>
+            </div>
+
+            <form action="/login" method="post">
+                <input type="text" name="username" placeholder="Usuário" required
+                        class="w-full px-4 py-2 mb-4 rounded-lg bg-gray-800 text-white border border-purple-500 focus:outline-none focus:ring-2 focus:ring-purple-400">
+                
+                <input type="password" name="password" placeholder="Senha" required
+                        class="w-full px-4 py-2 mb-4 rounded-lg bg-gray-800 text-white border border-purple-500 focus:outline-none focus:ring-2 focus:ring-purple-400">
+                
+                <select name="role" required
+                        class="w-full px-4 py-2 mb-4 rounded-lg bg-gray-800 text-white border border-purple-500 focus:outline-none focus:ring-2 focus:ring-purple-400">
+                    <option value="">Usuário:</option>
+                    <option value="discipulador">Discipulador</option>
+                    <option value="discipulo">Discípulo</option>
+                </select>
+
+                <button type="submit"
+                        class="w-full bg-gradient-to-r from-purple-600 to-blue-500 hover:from-purple-700 hover:to-blue-600 text-white font-bold py-2 rounded-lg transition-all">
+                    Entrar
+                </button>
+            </form>
+
+            <div class="text-sm text-purple-200 mt-4 text-center space-y-1">
+                <a href="/register" class="block hover:underline">Criar conta</a>
+                <a href="/reset-password" class="block hover:underline">Esqueci minha senha</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
